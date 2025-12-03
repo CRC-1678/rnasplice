@@ -294,7 +294,8 @@ SwitchList <- importRdata(
     isoformNtFasta       = transcript_sequences,
     comparisonsToMake    = contrasts,
     showProgress = FALSE,
-    quiet = TRUE
+    quiet = TRUE,
+    ignoreAfterPeriod=TRUE #for Ensembl annotations only
 )
 
 
