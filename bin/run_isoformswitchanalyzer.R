@@ -295,7 +295,8 @@ SwitchList <- importRdata(
     comparisonsToMake    = contrasts,
     showProgress = FALSE,
     quiet = TRUE,
-    ignoreAfterPeriod=TRUE #for Ensembl annotations only
+    ignoreAfterPeriod=TRUE, #for Ensembl annotations only
+    detectUnwantedEffects = FALSE
 )
 
 
